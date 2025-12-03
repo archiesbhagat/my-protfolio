@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archies Bhagat | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Archies Bhagat, an aspiring Software Engineer specializing in full-stack web development.">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="prot.css">
+</head>
+<body>
+    <canvas id="canvas-bg"></canvas>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">&lt;Archies/&gt;</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="hero-name">Archies Bhagat.</h1>
+                <h2 class="hero-title">I build scalable web applications.</h2>
+                <p class="hero-description">
+                    Aspiring Software Engineer with strong foundations in full-stack web development, scalable system architecture, and algorithmic problem solving. Passionate about clean code and impactful technologies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="mailto:archiesbhagat@gmail.com" class="btn btn-outline">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/archiesbhagat" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/archiesbhagat" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:archiesbhagat@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919156972769" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-pad">
+        <div class="container hidden">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                 <div class="about-img-container">
+                    <div class="img-wrapper">
+                        <img src="Archies.JPEG" alt="Archies Bhagat" class="profile-pic">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I am a recent B.Tech graduate in Electronics & Telecommunication with a deep passion for software engineering. My journey revolves around solving complex problems and building intuitive web experiences.
+                    </p>
+                    <p>
+                        With a strong grounding in Data Structures and Algorithms (having solved **1000+ problems** across top platforms), I bring an analytical mindset to full-stack development. I have built production-grade web apps and love optimizing performance in real-world environments.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-pad bg-alt">
+        <div class="container hidden">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages & Core</h3>
+                    <div class="skill-tags">
+                        <span>Java</span><span>C#</span><span>.NET</span><span>C++</span><span>JavaScript (ES6+)</span><span>SQL</span><span>Python</span><span>DSA</span><span>OOP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fab fa-react"></i> Frontend Web</h3>
+                    <div class="skill-tags">
+                        <span>React.js</span><span>Tailwind CSS</span><span>Bootstrap</span><span>HTML5</span><span>CSS3</span><span>Chakra UI</span><span>Redux</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend & Databases</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>MongoDB</span><span>MySQL</span><span>Firebase</span><span>Hibernate</span><span>SpringBoot</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & DevOps</h3>
+                    <div class="skill-tags">
+                        <span>Git & GitHub</span><span>VS Code</span><span>Postman</span><span>Netlify</span><span>Vercel</span><span>Docker (Basic)</span><span>Agile/Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-pad">
+        <div class="container hidden">
+            <h2 class="section-title">Where I've Worked</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="exp-role">Software Development Engineer</h3>
+                        <h4 class="exp-company">DK Techno’s, Pune <span>| Jan 2024 – Present</span></h4>
+                        <ul class="exp-details">
+                            <li>Built cross-browser, mobile-responsive web interfaces with React.js, HTML, and CSS, resulting in a 30% boost in user engagement.</li>
+                            <li>Reduced initial load times by 40% through code-splitting, lazy loading, and React.memo optimization.</li>
+                            <li>Integrated SEO-compliant design practices and improved accessibility scores across the application.</li>
+                            <li>Participated in Agile sprints; collaborated with backend and design teams to deliver 10+ production features.</li>
+                            <li>Refactored legacy code, reducing technical debt and aligning with modern JavaScript best practices.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-pad bg-alt">
+        <div class="container hidden">
+            <h2 class="section-title">Some Things I've Built</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">MINGLEVERSE – Social Media Platform</h3>
+                        <div class="project-tech">
+                            <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Express</span>
+                        </div>
+                        <p class="project-description">
+                            End-to-end MERN application supporting user registration, authentication (JWT), follow systems, and dynamic feed updates. Architected modular React components with efficient state handling. Hosted on Vercel with 90+ Lighthouse performance scores.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/archiesbhagat" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="Live Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">COINVIEW – Live Crypto Dashboard</h3>
+                        <div class="project-tech">
+                            <span>React.js</span><span>Chakra UI</span><span>CoinGecko API</span><span>Chart.js</span>
+                        </div>
+                        <p class="project-description">
+                            Developed a live cryptocurrency tracking app with real-time prices, interactive charts, and currency filtering. Implemented data caching with custom hooks for enhanced UX. Achieved Lighthouse score of 95+ for performance and accessibility.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/archiesbhagat" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="Live Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">ALGOARENA – Competitive Coding Arena</h3>
+                        <div class="project-tech">
+                            <span>React.js</span><span>Firebase</span><span>Firestore</span><span>WebSockets</span>
+                        </div>
+                        <p class="project-description">
+                            A live coding battle platform where users solve challenges head-to-head in real-time. Features Firebase Auth for sign-in, Firestore for real-time leaderboards, and integrated CodeMirror with WebSockets for live code synchronization.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/archiesbhagat" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="Live Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">E-MART – E-Commerce Platform</h3>
+                        <div class="project-tech">
+                            <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Redux</span>
+                        </div>
+                        <p class="project-description">
+                            Developed full user cart functionality, checkout flow, product filtering, and payment simulation. Includes an Admin dashboard for product CRUD operations and an analytics dashboard using Chart.js.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/archiesbhagat" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="Live Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section-pad">
+        <div class="container hidden">
+            <h2 class="section-title">Achievements & Recognition</h2>
+            <ul class="achievements-list">
+                <li><i class="fas fa-trophy"></i> Solved over <strong>1000+ DSA problems</strong> on LeetCode, Codeforces, and AtCoder; consistently ranked in top 5% globally.</li>
+                <li><i class="fas fa-star"></i> <strong>5★ C++ coder</strong> on HackerRank; achieved top 10% in national coding challenges (CodeKaze, TCS CodeVita).</li>
+                <li><i class="fas fa-users"></i> Conducted and hosted college-level coding contests with 150+ participants.</li>
+                <li><i class="fas fa-code-branch"></i> Built scalable side-projects with 500+ active users and open-sourced on GitHub with 100+ stars.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education" class="section-pad bg-alt">
+        <div class="container hidden" style="text-align: center;">
+            <h2 class="section-title" style="justify-content: center;">Education</h2>
+            <h3>Bachelor of Technology – Electronics & Telecommunication</h3>
+            <p class="edu-school">Walchand Institute of Technology, Solapur | 2020 – 2024</p>
+            <p class="edu-cgpa">CGPA: 9.10 / 10</p>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer-section">
+        <div class="container footer-content hidden">
+            <h2 class="footer-title">Get In Touch</h2>
+            <p>I am currently looking for full-time software engineering opportunities. Whether you have a question or just want to say hi, my inbox is always open!</p>
+            <a href="mailto:archiesbhagat@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+            
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/archiesbhagat" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/archiesbhagat" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:archiesbhagat@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <p class="copyright">
+                Designed & Built by Archies Bhagat &copy; <span id="year"></span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
